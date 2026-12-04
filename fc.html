@@ -71,10 +71,7 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 /* ---------- portada ---------- */
 .cover{text-align:center}
-.big-logo{width:120px;height:120px;margin:0 auto 26px;border-radius:30px;display:grid;place-items:center;
-  background:linear-gradient(135deg,var(--cel2),var(--cel3));color:#00131f;font-weight:900;font-size:30px;letter-spacing:1px;
-  box-shadow:0 0 0 10px rgba(56,189,248,.08),0 0 70px rgba(56,189,248,.6);animation:pulse 3s ease-in-out infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 22px rgba(56,189,248,0),0 0 100px rgba(56,189,248,.8)}}
+.big-logo{display:block;width:190px;height:auto;margin:0 auto 26px;filter:drop-shadow(0 0 30px rgba(56,189,248,.35))}
 .cover h1{margin:22px 0 14px}
 .cover .sub{max-width:640px;margin:0 auto}
 .hint{margin-top:44px;display:inline-flex;gap:10px;align-items:center;color:var(--mut);font-size:14px}
@@ -225,19 +222,16 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <!-- ================= 1. PORTADA ================= -->
 <section class="slide cover">
   <div class="inner">
-    <div class="big-logo pop" style="--d:0">C.E.C.I</div>
-    <div class="tag a" style="--d:1"><i></i> Academia C.E.C.I · English Grammar</div>
+    <img class="big-logo pop" style="--d:0" src="icon.png" alt="Academia C.E.C.I">
     <h1 class="a" style="--d:2">The <span class="hl">Future</span><br>&amp; <span class="hl">Conditionals</span></h1>
-    <p class="sub a" style="--d:3">Future Simple · Future Continuous · Future Perfect · Future Perfect Continuous · Zero &amp; First Conditional</p>
+    <p class="sub a" style="--d:3">Fifth level</p>
   </div>
 </section>
 
-<!-- ================= 2. AGENDA ================= -->
+<!-- ================= 2. INDEX ================= -->
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Today's class · La clase de hoy</div>
-    <h2 class="a" style="--d:1">What will we <span class="hl">learn</span>?</h2>
-    <p class="sub a" style="--d:2">¿Qué vamos a aprender? Hacé clic en un tema para ir directo.</p>
+    <h2 class="a" style="--d:1"><span class="hl">Index</span></h2>
     <div class="agenda">
       <div class="ag a" style="--d:3" data-go="sec-1"><div class="n">01</div><h3>Future Simple</h3><p>will + verb</p></div>
       <div class="ag a" style="--d:4" data-go="sec-2"><div class="n">02</div><h3>Future Continuous</h3><p>will be + verb-ing</p></div>
@@ -261,7 +255,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">Future <span class="hl">Simple</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it to talk about the future: <b class="hl">decisions</b> we make now, <b class="hl">promises</b>, and things we <b class="hl">think</b> will happen.</p></div>
@@ -289,7 +282,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">Future <span class="hl">Simple</span></h2>
     <div class="formula a" style="--d:2"><span class="fp">Subject</span><span class="fp op">+</span><span class="fp k">will</span><span class="fp op">+</span><span class="fp">verb (base)</span></div>
     <div class="cards">
@@ -320,7 +312,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">Future <span class="hl">Continuous</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it for an action that will be <b class="hl">happening</b> (in progress) at a <b class="hl">specific time</b> in the future.</p></div>
@@ -347,7 +338,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">Future <span class="hl">Continuous</span></h2>
     <div class="formula a" style="--d:2"><span class="fp">Subject</span><span class="fp op">+</span><span class="fp k">will be</span><span class="fp op">+</span><span class="fp">verb-ing</span></div>
     <div class="cards">
@@ -378,7 +368,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">Future Perfect <span class="hl">Simple</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it for an action that will be <b class="hl">finished before</b> a specific time in the future.</p></div>
@@ -406,7 +395,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">Future Perfect <span class="hl">Simple</span></h2>
     <div class="formula a" style="--d:2"><span class="fp">Subject</span><span class="fp op">+</span><span class="fp k">will have</span><span class="fp op">+</span><span class="fp">past participle</span></div>
     <div class="cards">
@@ -437,7 +425,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">Future Perfect <span class="hl">Continuous</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it to say <b class="hl">how long</b> an action will be happening <b class="hl">until</b> a time in the future.</p></div>
@@ -464,7 +451,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">Future Perfect <span class="hl">Continuous</span></h2>
     <div class="formula a" style="--d:2"><span class="fp">Subject</span><span class="fp op">+</span><span class="fp k">will have been</span><span class="fp op">+</span><span class="fp">verb-ing</span></div>
     <div class="cards">
@@ -495,7 +481,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">Zero <span class="hl">Conditional</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it for <b class="hl">facts</b> and things that are <b class="hl">always true</b>. If this happens, that happens. Every time.</p></div>
@@ -520,7 +505,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">Zero <span class="hl">Conditional</span></h2>
     <div class="formula a" style="--d:2"><span class="fp k">If</span><span class="fp op">+</span><span class="fp">present simple</span><span class="fp op">,</span><span class="fp">present simple</span></div>
     <div class="cards">
@@ -551,7 +535,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <section class="slide">
   <div class="inner two">
     <div>
-      <div class="tag a" style="--d:0"><i></i> Concept · Concepto</div>
       <h2 class="a" style="--d:1">First <span class="hl">Conditional</span></h2>
       <div class="lang en a" style="--d:2"><div class="flag">EN</div>
         <p>We use it for <b class="hl">real</b> and <b class="hl">possible</b> situations in the future, and their results.</p></div>
@@ -576,7 +559,6 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 
 <section class="slide">
   <div class="inner">
-    <div class="tag a" style="--d:0"><i></i> Structure · Estructura</div>
     <h2 class="a" style="--d:1">First <span class="hl">Conditional</span></h2>
     <div class="formula a" style="--d:2"><span class="fp k">If</span><span class="fp op">+</span><span class="fp">present simple</span><span class="fp op">,</span><span class="fp k">will</span><span class="fp op">+</span><span class="fp">verb</span></div>
     <div class="cards">
@@ -598,7 +580,7 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
 <!-- ================= FINAL ================= -->
 <section class="slide end">
   <div class="inner">
-    <div class="big-logo pop" style="--d:0">C.E.C.I</div>
+    <img class="big-logo pop" style="--d:0" src="icon.png" alt="Academia C.E.C.I">
     <h1 class="a" style="--d:1">Thanks for your <span class="hl">attention!</span></h1>
   </div>
 </section>
