@@ -636,6 +636,26 @@ h2{font-size:clamp(34px,4.6vw,64px);font-weight:800;line-height:1.05;letter-spac
     sx = null;
   });
 
+  // mouse: clic izquierdo = diapositiva anterior, clic derecho = diapositiva siguiente
+  // (se ignoran los toques en celular y los clics en el índice de temas)
+  let lastTouch = 0;
+  document.addEventListener('touchstart', () => { lastTouch = Date.now(); }, { passive: true });
+  document.addEventListener('touchend', () => { lastTouch = Date.now(); }, { passive: true });
+  const fromTouch = () => Date.now() - lastTouch < 1000;
+  const onLink = t => t && t.closest && t.closest('[data-go], a, button, input, select, textarea');
+
+  document.addEventListener('click', e => {
+    if (e.button !== 0 || fromTouch() || onLink(e.target)) return;
+    const sel = window.getSelection && window.getSelection();
+    if (sel && String(sel).length) return;
+    prev();
+  });
+  document.addEventListener('contextmenu', e => {
+    if (fromTouch()) return;
+    e.preventDefault();
+    next();
+  });
+
   // agenda: ir al tema
   document.querySelectorAll('[data-go]').forEach(el => {
     el.onclick = () => go(slides.indexOf(document.getElementById(el.dataset.go)));
